@@ -15,6 +15,9 @@ on:
     # ║  Use https://time.is/UTC to find your local time in UTC       ║
     # ╚═══════════════════════════════════════════════════════════════╝
     - cron: '54 15 * * *'
+    - cron: '0 9 * * *'   
+    - cron: '0 12 * * *'  
+    - cron: '0 21 * * *'  
 
   # This adds a "Run workflow" button so you can test manually
   workflow_dispatch:
