@@ -16,8 +16,10 @@ on:
     # ╚═══════════════════════════════════════════════════════════════╝
     - cron: '54 15 * * *'
     - cron: '0 9 * * *'   
-    - cron: '0 12 * * *'  
-    - cron: '30 20 * * *'  
+    - cron: '0 12 * * *' 
+    - cron: '05 06 * * *'
+    - cron: '05 07 * * *'
+    - cron: '05 08 * * *'
 
   # This adds a "Run workflow" button so you can test manually
   workflow_dispatch:
